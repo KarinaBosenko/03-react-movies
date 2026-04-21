@@ -25,10 +25,10 @@ function App() {
 
       const data = await fetchMovie(query);
 
-      if (data.results.length === 0) {
+      if (data.length === 0) {
         toast.error("No movies found for your request.");
       }
-      setMovies(data.results);
+      setMovies(data);
     } catch (error) {
       console.error(error);
       setIsError(true);
